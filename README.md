@@ -98,6 +98,12 @@ npm run build
 
 O projeto foi publicado utilizando a plataforma Vercel.
 
+## Arquitetura
+
+Este projeto utiliza o App Router do Next.js 15,
+localizado em `src/app`, onde as rotas são
+definidas através da estrutura de pastas.
+
 ## Autor
 
 Diego Velausen
