@@ -1,0 +1,92 @@
+[
+    {
+        "id": 1,
+        "slug": "introducao-nextjs-15",
+        "titulo": "Introdução ao Next.js 15",
+        "autor": "Diego Velausen",
+        "data": "2026-06-14",
+        "descricao": "Conheça os principais recursos do Next.js 15 e suas vantagens para aplicações React modernas.",
+        "conteudo": "O Next.js 15 é uma evolução importante do framework React criado pela Vercel. Ele oferece melhorias de desempenho, renderização otimizada e uma experiência mais moderna para desenvolvimento web.\n\nCom o App Router, a criação de rotas se torna mais intuitiva e organizada. Além disso, os componentes do servidor permitem reduzir a quantidade de JavaScript enviado para o navegador.\n\nOutro destaque é a integração nativa com recursos de SEO, renderização estática e deploy simplificado através da Vercel.\n\nEssas características fazem do Next.js uma das tecnologias mais utilizadas no mercado atualmente."
+    },
+    {
+        "id": 2,
+        "slug": "seo-com-nextjs",
+        "titulo": "SEO com Next.js",
+        "autor": "Diego Velausen",
+        "data": "2026-06-15",
+        "descricao": "Aprenda como melhorar o posicionamento do seu site utilizando recursos de SEO no Next.js.",
+        "conteudo": "SEO é um conjunto de práticas que ajudam os mecanismos de busca a entenderem melhor o conteúdo de uma página.\n\nNo Next.js, podemos utilizar a função generateMetadata para criar títulos e descrições dinâmicas para cada rota.\n\nIsso melhora a indexação do conteúdo e aumenta a relevância da aplicação nos resultados de busca.\n\nAplicações que utilizam renderização no servidor costumam apresentar melhores resultados de SEO."
+    },
+    {
+        "id": 3,
+        "slug": "typescript-para-react",
+        "titulo": "TypeScript para React",
+        "autor": "Diego Velausen",
+        "data": "2026-06-16",
+        "descricao": "Entenda como o TypeScript aumenta a segurança e produtividade em projetos React.",
+        "conteudo": "O TypeScript adiciona tipagem estática ao JavaScript, permitindo detectar erros durante o desenvolvimento.\n\nEm projetos React, ele ajuda a definir contratos claros para componentes, propriedades e estados.\n\nEssa abordagem reduz bugs e facilita a manutenção do código ao longo do tempo.\n\nAlém disso, o suporte das IDEs se torna muito mais eficiente."
+    },
+    {
+        "id": 4,
+        "slug": "server-components",
+        "titulo": "Server Components no Next.js",
+        "autor": "Diego Velausen",
+        "data": "2026-06-17",
+        "descricao": "Conheça os benefícios dos Server Components para desempenho e escalabilidade.",
+        "conteudo": "Server Components executam diretamente no servidor e enviam apenas o resultado necessário para o navegador.\n\nIsso reduz significativamente a quantidade de JavaScript carregada pelo cliente.\n\nO resultado é uma aplicação mais rápida e eficiente, especialmente em páginas que dependem de consultas a bancos de dados ou APIs.\n\nO App Router do Next.js utiliza esse conceito por padrão."
+    },
+    {
+        "id": 5,
+        "slug": "deploy-com-vercel",
+        "titulo": "Deploy com Vercel",
+        "autor": "Diego Velausen",
+        "data": "2026-06-18",
+        "descricao": "Veja como publicar aplicações Next.js utilizando a plataforma Vercel.",
+        "conteudo": "A Vercel é a plataforma criada pelos desenvolvedores do Next.js e oferece integração nativa com projetos hospedados no GitHub.\n\nApós conectar o repositório, o deploy ocorre automaticamente a cada novo push realizado.\n\nAlém da simplicidade, a plataforma oferece excelente desempenho e suporte a recursos avançados do framework.\n\nPor isso, é uma das opções mais populares para hospedagem de aplicações Next.js."
+    },
+    {
+        "id": 6,
+        "slug": "app-router-na-pratica",
+        "titulo": "App Router na Prática",
+        "autor": "Diego Velausen",
+        "data": "2026-06-19",
+        "descricao": "Aprenda a utilizar o App Router para criar aplicações modernas no Next.js.",
+        "conteudo": "O App Router introduz uma nova forma de organizar rotas em aplicações Next.js. Com ele, cada pasta representa uma rota e os arquivos page.tsx definem o conteúdo exibido.\n\nEsse modelo torna o projeto mais intuitivo e facilita a manutenção. Além disso, ele trabalha nativamente com layouts compartilhados e Server Components.\n\nPor esses motivos, o App Router se tornou a abordagem recomendada pela equipe do Next.js."
+    },
+    {
+        "id": 7,
+        "slug": "acessibilidade-web",
+        "titulo": "Acessibilidade Web",
+        "autor": "Diego Velausen",
+        "data": "2026-06-20",
+        "descricao": "Boas práticas para criar aplicações acessíveis para todos os usuários.",
+        "conteudo": "A acessibilidade garante que pessoas com diferentes necessidades possam utilizar aplicações web de maneira eficiente.\n\nUtilizar HTML semântico, fornecer textos alternativos para imagens e garantir contraste adequado são práticas fundamentais.\n\nInvestir em acessibilidade melhora a experiência do usuário e amplia o alcance da aplicação."
+    },
+    {
+        "id": 8,
+        "slug": "performance-front-end",
+        "titulo": "Performance Front-End",
+        "autor": "Diego Velausen",
+        "data": "2026-06-21",
+        "descricao": "Estratégias para melhorar o desempenho de aplicações web.",
+        "conteudo": "A performance é um dos fatores mais importantes para a experiência do usuário.\n\nReduzir o tamanho dos arquivos enviados ao navegador e otimizar carregamentos melhora significativamente os tempos de resposta.\n\nO Next.js oferece recursos nativos que ajudam a alcançar excelentes resultados."
+    },
+    {
+        "id": 9,
+        "slug": "boas-praticas-em-react",
+        "titulo": "Boas Práticas em React",
+        "autor": "Diego Velausen",
+        "data": "2026-06-22",
+        "descricao": "Conheça padrões que ajudam a manter aplicações React organizadas.",
+        "conteudo": "Projetos React bem estruturados são mais fáceis de evoluir e manter.\n\nSeparar responsabilidades, criar componentes reutilizáveis e utilizar tipagem adequada são práticas recomendadas.\n\nEsses cuidados reduzem a complexidade do código e aumentam a produtividade da equipe."
+    },
+    {
+        "id": 10,
+        "slug": "renderizacao-estatica-e-dinamica",
+        "titulo": "Renderização Estática e Dinâmica",
+        "autor": "Diego Velausen",
+        "data": "2026-06-23",
+        "descricao": "Entenda as diferenças entre SSG, SSR e renderização dinâmica.",
+        "conteudo": "O Next.js oferece diferentes estratégias de renderização para atender diversos cenários.\n\nA geração estática cria páginas durante o build, enquanto a renderização no servidor gera o conteúdo sob demanda.\n\nEscolher a estratégia adequada impacta diretamente a performance e a experiência do usuário."
+    }
+]

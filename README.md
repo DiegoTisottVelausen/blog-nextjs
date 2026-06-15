@@ -1,36 +1,105 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Blog Next.js
 
-## Getting Started
+Projeto desenvolvido com **Next.js 15**, utilizando **App Router**, **rotas dinâmicas**, **Server Components**, **SEO dinâmico** e **geração estática de páginas (SSG)**.
 
-First, run the development server:
+## Sobre o Projeto
+
+Este projeto consiste em um blog onde os artigos são carregados dinamicamente a partir de um arquivo JSON local. Cada artigo possui sua própria rota dinâmica e metadados específicos para SEO.
+
+O objetivo foi praticar conceitos fundamentais do Next.js 15, incluindo:
+
+* App Router
+* Rotas Dinâmicas
+* Server Components
+* SEO com generateMetadata
+* Static Site Generation (SSG)
+* CSS Modules
+* Organização de projeto com TypeScript
+
+## Tecnologias Utilizadas
+
+* Next.js 15
+* React
+* TypeScript
+* CSS Modules
+* App Router
+
+## Estrutura do Projeto
+
+```bash
+src/
+│
+├── app/
+│   ├── artigos/
+│   │   └── [slug]/
+│   ├── layout.tsx
+│   ├── page.tsx
+│   ├── not-found.tsx
+│   └── globals.css
+│
+├── data/
+│   └── artigos.json
+│
+├── lib/
+│   └── artigos.ts
+│
+└── types/
+    └── artigo.ts
+```
+
+## Funcionalidades
+
+* Listagem de artigos na página inicial
+* Rotas dinâmicas para cada artigo
+* SEO dinâmico com generateMetadata
+* Geração estática utilizando generateStaticParams
+* Página personalizada para conteúdo não encontrado (404)
+* Interface responsiva utilizando CSS Modules
+
+## Como Executar o Projeto
+
+Clone o repositório:
+
+```bash
+git clone URL_DO_REPOSITORIO
+```
+
+Acesse a pasta do projeto:
+
+```bash
+cd blog-nextjs
+```
+
+Instale as dependências:
+
+```bash
+npm install
+```
+
+Execute o projeto:
 
 ```bash
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Abra no navegador:
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+```bash
+http://localhost:3000
+```
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+## Build de Produção
 
-## Learn More
+```bash
+npm run build
+```
 
-To learn more about Next.js, take a look at the following resources:
+## Deploy
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+O projeto foi publicado utilizando a plataforma Vercel.
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+## Autor
 
-## Deploy on Vercel
+Diego Velausen
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+Projeto desenvolvido como atividade prática do curso de Next.js da EBAC.

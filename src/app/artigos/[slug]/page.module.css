@@ -1,0 +1,44 @@
+.container {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 3rem 2rem;
+}
+
+.titulo {
+  font-size: 3rem;
+  margin-bottom: 1rem;
+}
+
+.meta {
+  margin-bottom: 2rem;
+  color: #555;
+}
+
+.linha {
+  margin: 2rem 0;
+}
+
+.conteudo p {
+  margin-bottom: 1.5rem;
+  line-height: 1.9;
+  text-align: justify;
+}
+
+.voltar {
+  display: inline-block;
+  margin-top: 2rem;
+  padding: 0.8rem 1.2rem;
+
+  border-radius: 8px;
+
+  background: #0070f3;
+  color: white;
+
+  text-decoration: none;
+
+  transition: 0.3s;
+}
+
+.voltar:hover {
+  background: #0058c7;
+}
